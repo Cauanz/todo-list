@@ -1,17 +1,17 @@
 const { getTodos, createTodo } = require("../controllers/todo");
 
-const router = require("express").Router();
+const routes = require("express").Router();
 
-router.get("/", (req, res) => {
+routes.get("/", (req, res) => {
   res.send("Hello World!")
 })
 
 
 // * GET /todos - get all todos
-router.get("/todos", getTodos);
+routes.get("/todos", getTodos);
 
 // * POST /todos - create a new todo
-router.post("/todos", createTodo);
+routes.post("/todos", createTodo);
 
 // * GET /todos/:id - get todo by id
 
@@ -22,4 +22,4 @@ router.post("/todos", createTodo);
 
 
 
-module.exports = router;
+module.exports = routes;
