@@ -206,10 +206,6 @@ The project is configured with **hot reload** thanks to Nodemon and Docker Compo
 | `MONGO_INITDB_ROOT_USERNAME` | MongoDB admin user     |
 | `MONGO_INITDB_ROOT_PASSWORD` | Admin password               |
 
-## 🤝 Contributing
-
-Contributions are always welcome! Feel free to open issues or pull requests.
-
 ## 📄 License
 
 This project is licensed under the ISC license.
